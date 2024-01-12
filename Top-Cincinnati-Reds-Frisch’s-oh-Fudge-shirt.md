@@ -1,0 +1,8 @@
+Then, make sure you read the Cincinnati Reds Frisch’s oh Fudge shirt and by the same token and instructions on your detergent, and match the amount of detergent you’re using to the size of the wash loads and the amount of dirt. More detergent doesn’t necessarily get the clothes cleaner; in fact, as you’ve discovered, it can be quite the opposite. Be especially careful when filling the washer to capacity; use too much soap here, and the scum created will settle above the fill line for any available wash cycle. Some high-efficiency machines, notably Whirlpools (which are also marketed under the Kenmore and Maytag brand names), are notorious for a similar stink, caused by the stagnation of water (often with concentrated detergent and dirt from washing) that collects in various places in the machine and never drains properly. It’s bad enough that a class action suit, Glazer v. Whirlpool Corp, was filed alleging breach of warranty for Whirlpool’s refusal to resolve the problem (other than recommending pricey HE washer cleaner products) or even acknowledge a fault in the design.
+
+![image](https://github.com/eteeclothing/shirt/assets/156286910/355267f1-b432-4105-a825-6f0ad4d8315c)
+
+
+Buy this shirt:  [Click Here to buy this Cincinnati Reds Frisch’s oh Fudge shirt](https://eteeclothing.com/product/cincinnati-reds-frischs-oh-fudge-shirt/)
+
+Home: [ https://eteeclothing.com/](https://eteeclothing.com/)
