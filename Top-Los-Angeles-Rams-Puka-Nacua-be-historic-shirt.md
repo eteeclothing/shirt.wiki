@@ -1,0 +1,6 @@
+But a promise is a promise, so after scratching my head for couple of minutes and watching youtube with instructions I started sewing. After several hours of this hard work I proudly presented the Los Angeles Rams Puka Nacua be historic shirt besides I will buy this doll to my daughter. What was her reaction? I was dating a white girl. She invited me to her cousin’s wedding rehearsal. I’m the only Black person there. At the dinner, some of her family members begin a very uncomfortable conversation with me about Black American slang. It’s not really a conversation. It’s their belief that only Black people use slang. And they think I should be the sole Black representative. I try to change the conversation to how all Americans use slang. But they keep ignoring that.
+
+![image](https://github.com/eteeclothing/shirt/assets/156286910/19f3c001-244e-49b0-b39f-f385053434c6)
+Buy this shirt:  [Click Here to buy this Los Angeles Rams Puka Nacua be historic shirt](https://eteeclothing.com/product/los-angeles-rams-puka-nacua-be-historic-shirt/)
+
+Home: [ https://eteeclothing.com/](https://eteeclothing.com/)
