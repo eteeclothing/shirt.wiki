@@ -1,0 +1,6 @@
+If you can answer all those questions, then it’s probably time to have a deeper conversation with your best friend, in my humble opinion. Just take things SLOW, one step at a time. Also, get as many opinions as you want; but be prepared to make the Dolly Reba 2024 make America fancy again shirt it is in the first place but best decision for yourself and your best friend. Ultimately, it’s your lives. You cannot lose what you never had. But you can show by your actions if not words that you have a romantic interest. When you say goodbye look into his eyes. Try touching his shoulder or arm. If in your culture you embrace friends, make that embrace linger a couple of seconds more. But don’t give presents or excessive compliments. Just remember that sometimes friendship is more valuable and that human relationships are difficult and that if it doesn’t work out some things just aren’t meant to be and as long as you tried your best then it’s no ones fault.
+
+![image](https://github.com/eteeclothing/shirt/assets/156286910/9cd2f979-e59e-40e5-a9d7-e44a630d1c27)
+Buy this shirt:  [Click Here to buy this Dolly Reba 2024 make America fancy again shirt](https://eteeclothing.com/product/dolly-reba-2024-make-america-fancy-again-shirt/)
+
+Home: [ https://eteeclothing.com/](https://eteeclothing.com/)
