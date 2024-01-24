@@ -1,0 +1,6 @@
+Linen can be work with a suit but this colour and pattern makes it casual. A cotton/linen blend results in a softer hand and a more consistent texture NO! Throughout history very short skirts were enjoyed as the Never give up and back down go Lions win or lose shirt Besides,I will do this most comfortable garment a male can wear before the puritanical restrictions where put forth by the church, industrial revolution and horse riding. Skirts are now trending for men once again. Fashion goes in cycles and pants are no longer necessary for most industrial work and horse transportation is no longer common. Men are rediscovering skirts and note these 5,000 + guys are NOT “cross dressing” to look like or impersonate women: Men in Mini Skirts Skirts come in many many different styles opening up a huge selection for men unlike men’s typical clothing. Both men and women can wear the same skirts. There is NO need for a so called “men’s skirt”!
+
+![image](https://github.com/eteeclothing/shirt/assets/156286910/18473f5f-03d0-45ec-8b8a-f07655b882e6)
+Buy this shirt:  [Click Here to buy this Never give up and back down go Lions win or lose shirt](https://eteeclothing.com/product/never-give-up-and-back-down-go-lions-win-or-lose-shirt/)
+
+Home: [ https://eteeclothing.com/](https://eteeclothing.com/)
