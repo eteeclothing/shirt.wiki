@@ -1,0 +1,7 @@
+That means wearing clothing that actually fits me. Plus all the You’re the Kelce to my Mahomes shirt moreover I love this colours and styles and… so much more. Female clothing is awesome in its variety. And it’s even acceptable to wear ‘male’ clothes if you feel so inclined. When I’m doing physical labour it’s nice to wear something practical. As far as I can tell based on my experiences, the only clothing that should not be worn by one of the Illusory Sexes are obviously female clothing by those with a male phenotype. As a woman in a Western country anything is fair game. Wear something ‘feminine’ as a bloke and at the very least you get people around you to question your status as a heterosexual male. Being a tomboy as a girl is fine, though. Growing up in a farming community, our village didn’t have much in the way of ‘proper women’. Unless wearing coveralls and helping to pitch in with some heavy equipment, feeding animals and cleaning out stables is considered being a ‘proper woman’. 
+
+![image](https://github.com/eteeclothing/shirt/assets/156286910/5ce70baa-c87b-43e8-aba3-45a9390d0ff3)
+
+Buy this shirt:  [Click Here to buy this You’re the Kelce to my Mahomes shirt](https://eteeclothing.com/product/youre-the-kelce-to-my-mahomes-shirt/)
+
+Home: [ https://eteeclothing.com/](https://eteeclothing.com/)
