@@ -1,0 +1,6 @@
+So Monday comes. I shampoo my hair and make an effort to look presentable. I meet him and we go out. The whole time, I AM DYING of excitement and pure bliss and happiness. We’d known each other for a while, it was time he’d stop giving me mixed signals and ask me out already. We are talking and he says: That was the Ciryl Gane Bon Gamin the fighting pride of Paris France signature shirt and by the same token and most awkward “date” of my life. The entire time, I was faking a smile when on the inside, I was devdas. :p Tell your “friend” to quit it! If she continues to mock the other girl, tell her to shut the F*(k up when she does that, but do it in front of other people. My advice is that you trust your beloved rescues as they love you unconditionally. And also know that you are capable of being— and ought to be — your own best friend. It has taken years of psychological therapy to come to this realization.
+
+![image](https://github.com/eteeclothing/shirt/assets/156286910/c6b34a6f-2d5f-41b4-a5a9-c1f4e0c4132d)
+Buy this shirt:  [Click Here to buy this Ciryl Gane Bon Gamin the fighting pride of Paris France signature shirt](https://eteeclothing.com/product/ciryl-gane-bon-gamin-the-fighting-pride-of-paris-france-signature-shirt/)
+
+Home: [ https://eteeclothing.com/](https://eteeclothing.com/)
