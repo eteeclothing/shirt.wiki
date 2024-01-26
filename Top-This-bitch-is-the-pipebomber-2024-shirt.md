@@ -1,0 +1,6 @@
+A2A When commercial’s come on TV and do small tasks like put the This bitch is the pipebomber 2024 shirt so you should to go to store and get this washed clothes from the washer to the dryer, take the dried clothes out of the dryer to be folded, go into the kitchen to put dirty dishes in the dishwasher, go to get the mail out of the mailbox, go through the junk mail, bring the garbage to the garbage can, make the bed. In a half hour show, there is at least 8 minutes of commercial and in an hour show there is about 16 minutes of commercials. To me that is valuable time wasted to sit there and watch the commercials. I have gotten pretty good at knowing when the commercial is over. I suspect it’s because in general, most people can have a drink or two without issue whereas it’s far less common to have a cigarette once or twice a week. There is some evidence that an occasional glass of red wine might provide some health benefits (The truth about red wine and heart health
+
+![image](https://github.com/eteeclothing/shirt/assets/156286910/12851c1a-e4fb-4855-8e9f-79b1d9d588f9)
+Buy this shirt:  [Click Here to buy this This bitch is the pipebomber 2024 shirt](https://eteeclothing.com/product/this-bitch-is-the-pipebomber-2024-shirt/)
+
+Home: [ https://eteeclothing.com/](https://eteeclothing.com/)
