@@ -1,0 +1,6 @@
+It wasn’t always so bad. In the Snoopy love Detroit Lions shirt moreover I love this late 70s and early 80s, a primetime TV show on one off the major networks would have at most, 12 minutes of commercials per hour. That meant the show you were watching was 48 minutes long. Today those same networks show roughly 20 minutes of commercials per hour. That means instead of getting a show that is 48 minutes long, you only get a show that is 40 minutes long. They wouldn’t do it if they thought the audience wouldn’t put up with it. They think so little of the audience that they think the audience will tolerate one minute of advertising for every two minutes of content. Some people won’t tolerate it and that is one of the reasons why the ratings the three major networks are getting are lower now than they used to be. They also have more competition. Well, if you were worried about having more competition, would you decrease the quality of your product to try to keep up? They do. Meanwhile, their ratings keep going down.
+
+![image](https://github.com/eteeclothing/shirt/assets/156286910/b4272bed-5533-40b2-902a-878a94636534)
+Buy this shirt:  [Click Here to buy this Snoopy love Detroit Lions shirt](https://eteeclothing.com/product/snoopy-love-detroit-lions-shirt/)
+
+Home: [ https://eteeclothing.com/](https://eteeclothing.com/)
